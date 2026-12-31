@@ -1,0 +1,41 @@
+.wt9{max-width:930px;text-align:center;margin:auto;color:var(--ink)}
+.wt9 [hidden]{display:none!important}
+.wt9 .wt9Row,.wt9Reports,.wt9Log,.wt9Form,.wt9Write{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px;margin:13px auto}
+.wt9Tile{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:8px;background:white;border:2px solid #bcdce8;border-radius:16px;box-shadow:0 3px #bcdce8;color:var(--ink);line-height:1.22;padding:12px 16px;font-weight:800;font-size:1.22rem;min-height:48px}
+.wt9Tile:hover:enabled{background:#fff6d9;border-color:#f2bd54}
+.wt9Tile:disabled.wt9No{background:#fff0ef;border-color:#f89e86;opacity:.7}
+.wt9Tile:disabled.wt9Yes,.wt9Tile[aria-pressed=true]{opacity:1;background:#e1ffed;border-color:#00a884;color:#06574c;box-shadow:0 3px #009b75}
+.wt9Card,.wt9Words,.wt9Reports span,.wt9Log span{background:#eff8ff;border-radius:17px;font-weight:800;font-size:1.3rem;padding:14px 18px;line-height:1.46;max-width:680px;margin:12px auto}
+.wt9Words{background:#fff6db;white-space:pre-line}
+.wt9Card p{margin:8px auto 0}
+.wt9Card img,.wt9Tile img{max-width:100%;object-fit:contain;vertical-align:middle;border-radius:10px;max-height:140px}
+.wt9Card img{margin:0 5px;height:110px}
+.wt9Card img[src*="land"],.wt9Card img[src*="photo"],.wt9Card img[src*="flag"]{display:block;margin:0 auto 8px}
+.wt9Card img[src*="land"]{height:144px;max-height:144px}
+.wt9Card img[src*="flag"]{height:68px}
+.wt9Land .wt9Tile,.wt9Photo .wt9Tile,.wt9Flag .wt9Tile{width:30%;align-self:stretch;padding:10px}
+.wt9Land .wt9Tile{justify-content:flex-start}
+.wt9Land img{height:58px}
+.wt9Land span,.wt9Log span,.wt9Reports span{font-size:1.06rem}
+.wt9Reports span,.wt9Log span{margin:0;padding:9px 15px}
+.wt9Log span b{display:block;color:#0a7261}
+.wt9Log .wt9Current{background:#ffeeb2}
+.wt9Flag img{height:90px}
+.wt9Days .wt9Tile,.wt9Write~.wt9Row .wt9Tile{font-size:1.05rem;padding:8px 12px}
+.wt9Skies .wt9Tile{width:14%;padding:8px 5px;font-size:1.03rem}
+.wt9Skies img{height:84px;width:100%}
+.wt9Pins .wt9Tile{min-width:55px}
+.wt9Map{width:min(100%,520px);position:relative;margin:0 auto}
+.wt9Map img{display:block;width:100%;border-radius:12px}
+.wt9 .wt9Map button[data-spot]{padding:1px;color:var(--ink);position:absolute;transform:translate(-50%,-50%);font-size:clamp(.68rem,2.45vw,1.04rem);background:#fff;font-weight:900;min-width:17%;border-radius:6px;line-height:1.35}
+.wt9 summary{cursor:pointer;color:#086459;font-size:1.07rem;font-weight:800}
+.wt9 details p{margin:6px auto}
+.wt9 input,.wt9 select{font-size:1.08rem;border-radius:10px;border:2px solid #a5cddf;padding:8px 9px;max-width:100%;font-weight:700;color:#173c60;background:#fff}
+.wt9 select{display:block;margin-top:5px}
+.wt9Form label{font-size:1rem;text-align:left}
+.wt9Storage{font-size:1rem;color:#445f79}
+@media(max-width:680px){.wt9 .wt9Row,.wt9Reports,.wt9Log{gap:7px}.wt9Tile{font-size:1.04rem;padding:10px}.wt9Skies .wt9Tile{width:30%}.wt9Skies img{height:60px}.wt9Land .wt9Tile{display:grid;grid-template-columns:26% 1fr;width:100%;text-align:left;gap:3px 10px}.wt9Land img{grid-row:span 2;height:47px;justify-self:center}.wt9Land span{font-size:.98rem}.wt9Flag img,.wt9Photo img{height:auto}.wt9Flag .wt9Tile,.wt9Photo .wt9Tile{font-size:1rem;padding:7px 4px;width:31%}.wt9Card,.wt9Words{font-size:1.09rem;padding:10px}.wt9Card img{height:78px}.wt9Days .wt9Tile{font-size:1rem}.wt9Write input{width:65%}.wt9Form label,.wt9Form select{width:100%}}
+.wt9 .wt9Map button[data-spot]:enabled:hover,.wt9 .wt9Map button[data-spot]:focus-visible{background:#ffe689;outline:2px solid #154d68}
+.wt9 .wt9Map button[data-spot]:disabled{opacity:1}
+.wt9 .wt9Map button.wt9Hot:disabled{background:#befcd8}
+.wt9 select{appearance:none;padding-right:2.2rem;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m6 9 6 6 6-6' fill='none' stroke='%231d567a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 8px center / 20px}

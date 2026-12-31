@@ -1,0 +1,9 @@
+svg.ph-mouth {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 300 / 176;
+  overflow: hidden;
+  border-radius: 18px;
+  background: #ccf5ee;
+}

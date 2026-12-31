@@ -1,0 +1,96 @@
+/* Silly sandwich studio */
+.sy-unit{container:silly / inline-size;--sy-border:#c6dfeb;--sy-font:var(--display);--sy-blue:#275582;--sy-mint:#e1f9ed}
+.sy-unit .btn{font-size:1.02rem;border-radius:14px;padding:.56rem .84rem;min-height:42px;gap:.4rem}
+.sy-row,.sy-name,.sy-paints,.sy-cards,.sy-guesses,.sy-copy{display:flex;align-items:center;justify-content:center;gap:.72rem;flex-wrap:wrap}
+.sy-row{margin:.9rem auto .5rem}
+.sy-unit .kicker{margin:.1rem auto .72rem}
+.sy-note{margin:1rem auto .35rem;min-height:1.4em;color:#49657c;font-weight:850}
+.sy-yes{color:#007155}
+.sy-no{color:#9f4015}
+.sy-quiz,.sy-game{margin:1rem auto .5rem;width:min(100%,790px)}
+.sy-cards,.sy-guesses{margin:1.25rem auto .6rem;gap:clamp(.46rem,2cqi,1rem)}
+.sy-cards button,.sy-toys button,.sy-talk button,.sy-guesses button{
+ display:grid;place-items:center;align-content:center;gap:.4rem;
+ flex:1;min-width:0;min-height:52px;padding:.85rem .35rem;font:600 clamp(1.06rem,2.5cqi,1.45rem)/1.12 var(--sy-font);color:var(--sy-blue);
+ background:white;border:2px solid var(--sy-border);box-shadow:0 4px 0 var(--sy-border);border-radius:18px
+}
+.sy-cards button:hover:not(:disabled),.sy-toys button:hover,.sy-talk button:hover,.sy-guesses button:hover:not(:disabled){border-color:#75b7d9}
+.sy-cards img,.sy-copy img{width:88%;height:clamp(75px,18cqi,145px);object-fit:contain}
+.sy-cards button.sy-checked,.sy-guesses button.sy-checked,.sy-toys [aria-pressed=true],.sy-unit .sy-row button[aria-pressed=true]{
+ opacity:1;background:var(--sy-mint);border-color:#57be9c;box-shadow:0 3px 0 #57be9c;color:#027657
+}
+.sy-layout{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(318px,1fr);gap:1.2rem;align-items:center;margin:1.25rem auto .3rem}
+.sy-panel{background:#f2f9ff;border:2px solid #d5e6f3;border-radius:23px;min-width:0;padding:1.1rem .8rem}
+.sy-panel h3,.sy-quiz h3{font-size:clamp(1.35rem,3cqi,1.62rem)}
+.sy-pad{min-width:0}
+.sy-paints{flex-wrap:nowrap;max-width:490px;margin:0 auto 1.1rem;gap:clamp(5px,1cqi,11px)}
+.sy-paints button{display:grid;place-items:center;border-radius:50% 44% 46% 42%;aspect-ratio:1;flex:1;min-width:0;box-shadow:inset 0 -3px 0 #0002;border:1px solid #0002}
+.sy-paints button[aria-pressed=true]{outline:2.5px solid #183c5a;outline-offset:2px}
+.sy-paints .ico{color:white;stroke-width:4;filter:drop-shadow(0 1px 2px #253649bd);width:67%;height:auto;visibility:hidden}
+.sy-paints [aria-pressed=true] .ico{visibility:visible}
+.sy-paper{width:100%;aspect-ratio:900/550;position:relative;overflow:hidden;border:3px solid #b0d7eb;border-radius:20px;isolation:isolate;
+ background:radial-gradient(#d0e8ee 1.1px,transparent 1.3px) center/20px 20px #f5fcff;box-shadow:0 4px 0 #d9ecf6}
+.sy-bread{position:absolute;width:85%;left:7.5%;background:#ffe7a4;border:clamp(2px,.48cqi,5px) solid #c07032;
+ box-shadow:inset 0 0 0 5px #ffbc5f,0 4px 0 #964e25}
+.sy-top{top:9%;height:25%;border-radius:24% 24% 8% 8% / 68% 68% 30% 30%}
+.sy-bottom{top:71%;height:17%;border-radius:6% 6% 12% 12% / 40% 40% 50% 50%}
+.sy-filling{position:absolute;inset:36% 11% 31%;background:#fff8db;border-left:3px solid #e78b36;border-right:3px solid #e78b36;box-shadow:0 5px 0 #f07f42}
+.sy-filling:before,.sy-filling:after{position:absolute;content:"";height:22%;inset-inline:-5%;background:#91c347;border:2px solid #529b44;border-radius:40%;rotate:2deg}
+.sy-filling:before{top:-9%}.sy-filling:after{bottom:-14%;rotate:-1deg}
+.sy-inside{position:absolute;display:flex;align-items:center;justify-content:center;inset:34% 10% 31%;gap:5%}
+.sy-inside>div{flex:1;position:relative;display:grid;place-items:center;border-radius:42%;background:#fff;border:2px dashed #f7be66;aspect-ratio:1;color:#97703e;font:600 clamp(1rem,4cqi,2.3rem) var(--sy-font)}
+.sy-inside>div:nth-child(1){rotate:-7deg}.sy-inside>div:nth-child(3){rotate:8deg}
+.sy-inside img{position:absolute;width:85%;height:85%;object-fit:contain}
+.sy-paper canvas,.sy-paper .sy-ink{position:absolute;inset:0;width:100%;height:100%;display:block}
+.sy-paper canvas{touch-action:none;cursor:crosshair}
+.sy-paper canvas:focus-visible{outline:3px solid #2675de;outline-offset:-3px}
+.sy-cursor{position:absolute;translate:-50% -50%;width:4%;aspect-ratio:1;pointer-events:none;border-radius:50%;outline:2px solid #254678;box-shadow:inset 0 0 0 3px white}
+.sy-name{margin-bottom:.9rem;gap:.38rem}
+.sy-name img{width:55px;aspect-ratio:1;object-fit:contain;mix-blend-mode:multiply}
+.sy-name select,.sy-panel input{color:var(--sy-blue);border:2px solid #a8cddd;padding:.38rem .48rem;font:600 1.24rem var(--sy-font);background:white;border-radius:12px}
+.sy-toys{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.66rem .4rem}
+.sy-toys button{font-size:1rem;padding:.45rem .2rem;border-radius:13px}
+.sy-toys img{width:88%;height:53px;object-fit:contain}
+.sy-unit img{mix-blend-mode:multiply}
+.sy-unit .sy-ink{mix-blend-mode:normal}
+.sy-copy{margin:.35rem auto 1rem;flex-direction:column;gap:.35rem}
+.sy-copy img{height:95px}
+.sy-copy h3{font-size:1.72rem;color:#6643a3}
+.sy-panel label{font-weight:850}
+.sy-panel input{display:block;width:min(100%,265px);text-align:center;margin:.54rem auto}
+.sy-story{text-align:left;font:600 clamp(1.16rem,2.6cqi,1.43rem)/1.7 var(--sy-font);margin-top:1.1rem}
+.sy-story b{color:#007656;font-weight:600}
+.sy-gap{padding:.15rem .56rem;border-radius:12px;background:#ffe384}
+.sy-talk{display:grid;gap:.76rem}
+.sy-talk button{grid-template-columns:30px 1fr 1fr;justify-items:start;text-align:left;font-size:1.15rem;padding:.76rem;border-radius:14px}
+.sy-talk .ico{color:#7555ac}
+.sy-talk b{font:600 1.08rem/1.15 var(--sy-font);color:#01664e;background:var(--sy-mint);padding:.43rem .7rem;border-radius:10px}
+.sy-guesses button{padding:.9rem .3rem}
+.sy-guesses button>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.16rem}
+.sy-guesses img{aspect-ratio:1;object-fit:contain;width:100%}
+@container silly (max-width:700px){
+ .sy-layout{display:flex;flex-direction:column;gap:.75rem;margin-top:1rem}
+ .sy-pad,.sy-panel{width:min(100%,510px)}
+ .sy-panel{padding:.64rem}
+ .sy-toys img{height:42px}
+ .sy-quiz .sy-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .sy-cards button:last-child:nth-child(odd){grid-column:1/-1;width:calc(50% - .3rem);justify-self:center}
+ .sy-talk button{grid-template-columns:24px 1fr;padding:.58rem;gap:.4rem;font-size:1.02rem}
+ .sy-talk b{grid-column:2;font-size:1rem}
+ .sy-guesses button{grid-template-columns:1fr;gap:.3rem;padding:.55rem .18rem}
+ .sy-guesses img{width:min(100%,52px)}
+ .sy-unit .btn{padding:.4rem .55rem;gap:.29rem;font-size:.94rem;min-height:39px}
+ .sy-row{gap:.38rem}
+ .sy-name img{width:42px}
+ .sy-toys button{font-size:.95rem}
+}
+@container silly (max-width:480px){
+ .sy-guesses button>div{width:100%;display:flex;flex-direction:column;align-items:center}
+ .sy-guesses img{width:min(94%,46px)}
+ .sy-paints{gap:6px}
+ .sy-copy img{height:62px}
+ .sy-name h3{font-size:1.17rem}
+ .sy-name select{padding:.22rem .28rem}
+ .sy-unit .sy-note{font-size:.97rem}
+}
+

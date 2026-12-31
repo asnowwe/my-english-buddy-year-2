@@ -1,0 +1,58 @@
+/* Unit 6 • bedroom clues and street questions */
+.rm6{max-width:890px;margin:auto;container:room / inline-size}
+.rm6 .btn{font-size:1.06rem;min-height:45px;padding:.52rem 1rem;border-radius:14px}
+.rm6-line{margin:.85rem auto .55rem;gap:12px}
+.rm6 .subtle{margin-bottom:1rem}
+.rm6-options{display:flex;flex-wrap:wrap;align-items:stretch;justify-content:center;gap:12px;margin:1rem auto}
+.rm6-card{position:relative;display:flex;align-items:center;justify-content:center;min-width:132px;padding:.8rem 1.1rem;background:white;color:#254967;border:2px solid #cae0ee;border-radius:17px;box-shadow:0 3px 0 #dbe7f0;font:600 1.24rem/1.3 var(--display)}
+.rm6-card:not(:disabled):hover{background:#f2efff;border-color:#9668d1}
+.rm6-card.rm6-ok{opacity:1;color:#006650;background:#def8ed;border-color:#159878;box-shadow:0 3px 0 #a3e4d0}
+.rm6-card.rm6-try{opacity:.7;background:#fff0e4;border-color:#d87950;color:#a6441e}
+.rm6-monsters,.rm6-stickers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:1rem auto;max-width:540px}
+.rm6-monsters>span,.rm6-stickers>span{display:flex;justify-content:space-around;gap:3px;align-items:center;background:#f1f7fb;padding:6px;border:2px solid transparent;border-radius:15px;font:600 1.3rem/1.3 var(--display)}
+.rm6-monsters>span:not(.rm6-now){opacity:.72}
+.rm6-monsters img{width:70%;border-radius:10px}
+.rm6-monsters b{min-width:20px}
+.rm6-monsters .rm6-now,.rm6-stickers .rm6-now{background:#fff5dd;border-color:#e9aa1d;color:#8c4900}
+.rm6-stickers{max-width:690px}
+.rm6-stickers>span{font:600 1.02rem/1.3 var(--display);background:#e5faf2;color:#006850;min-height:46px}
+.rm6-stickers .rm6-now~span{background:#eff6fb;color:#457297}
+.rm6-beds,.rm6-scenes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));max-width:746px}
+.rm6-scenes{grid-template-columns:repeat(3,minmax(0,1fr));max-width:725px}
+.rm6-beds button,.rm6-scenes button{padding:5px;min-width:0}
+.rm6-beds img,.rm6-scenes img{width:100%;border-radius:11px}
+.rm6-matched img+img{position:absolute;width:42%;right:2%;bottom:2%;border:3px solid #fff;box-shadow:0 2px 5px #20385035}
+.rm6-caption{margin:1.05rem auto;display:flex;align-items:center;justify-content:center;gap:18px;background:#eff8ff;padding:1rem;border-radius:21px;max-width:750px;font:600 1.55rem/1.35 var(--display)}
+.rm6-caption>img{width:35%;max-height:170px;object-fit:contain;border-radius:12px}
+.rm6-caption>div{flex:1;min-width:0}
+.rm6-slots,.rm6-words{display:flex;justify-content:center;flex-wrap:wrap;gap:9px}
+.rm6-slots span,.rm6-words button{min-width:57px;font:600 1.18rem/1.25 var(--display);padding:10px 14px}
+.rm6-slots span{background:#fff;border:2px dashed #9cb9dc;border-radius:13px;color:#7190af}
+.rm6-slots .rm6-in{background:#dcf8e8;border:2px solid #72cfa5;color:#087259}
+.rm6-pan{display:block;overflow-x:auto;max-width:710px;margin:1rem auto .65rem;border-radius:16px;box-shadow:0 0 0 2px #e0eef3}
+.rm6-map{position:relative;isolation:isolate}
+.rm6-map img{width:100%;height:auto}
+.rm6-map b{position:absolute;transform:translate(-50%,-50%);background:#15336d;color:white;border:1px solid #fff;border-radius:50%;box-shadow:0 0 0 1px #005880;display:grid;place-items:center;width:clamp(11px,2cqi,18px);aspect-ratio:1;font:900 clamp(8px,1.5cqi,12px)/1 Nunito,sans-serif}
+.rm6-big .rm6-map{width:1000px}
+.rm6-big .rm6-map b{width:20px;font-size:14px}
+.rm6-question{display:flex;align-items:center;justify-content:center;gap:1rem;max-width:550px;background:#fff7de;color:#634013;padding:.35rem .85rem;border-radius:14px;margin:1rem auto;font:600 1.28rem/1.3 var(--display)}
+.rm6-question img{width:86px;height:55px;object-fit:contain;mix-blend-mode:multiply}
+.rm6-numbers button{font-size:1.4rem;min-width:54px;padding:.6rem}
+@container room (max-width:580px){
+ .rm6-scenes,.rm6-beds,.rm6-stickers{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .rm6-monsters>span{flex-direction:column}
+ .rm6-monsters img{width:100%}
+ .rm6-caption{flex-direction:column;gap:10px;font-size:1.22rem}
+ .rm6-caption>img{width:min(100%,195px);max-height:135px}
+ .rm6-caption>div{width:100%}
+ .rm6 .btn{font-size:.98rem;padding:.5rem .72rem}
+ .rm6-question{font-size:1.06rem;gap:.45rem;padding:.52rem}
+ .rm6-question img{width:67px}
+ .rm6-numbers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));max-width:290px;gap:9px}
+ .rm6-numbers button{min-width:0}
+ .rm6-card{font-size:1.1rem}
+ .rm6-slots,.rm6-words{gap:6px}
+ .rm6-slots span,.rm6-words button{padding:10px;min-width:43px;font-size:1.06rem}
+ .rm6-line{gap:8px}
+}
+.rm6-copy{display:inline-block;font:600 1.18rem/1.36 var(--display);color:#285277;background:#ecf7ff;border-radius:14px;padding:.6rem 1rem;margin:.5rem auto}

@@ -1,0 +1,34 @@
+.bstudio {width:100%;min-width:0;max-width:940px;margin:auto;color:#14365a;font-size:1rem;text-align:center;line-height:1.4}
+.bstudio [hidden]{display:none!important}
+.bstudio .bs-heading,.bstudio .bs-line,.bstudio .bs-picks{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:10px}
+.bstudio .bs-heading h3{margin:0;font:600 clamp(1.25rem,3vw,1.7rem)/1.2 'Fredoka',sans-serif;color:#14365a}
+.bstudio .bs-count{display:inline-flex;align-items:center;gap:5px;font-weight:900;padding:5px 12px;background:#dbf7ed;color:#08715e;font-size:.95rem;border-radius:30px}
+.bstudio .bs-goal{margin:5px 0 12px;color:#426482;font-weight:800}
+.bstudio .bs-picks{gap:6px;max-width:630px;margin:0 auto}
+.bstudio .bs-picks button,.bstudio .bs-btn{appearance:none;display:inline-flex;align-items:center;justify-content:center;gap:6px;background:#fff;color:#14365a;border:2px solid #d5e4ef;box-shadow:0 2px #d5e4ef;min-height:43px;padding:7px 14px;font:inherit;font-weight:900;border-radius:14px;cursor:pointer}
+.bstudio .bs-picks button{position:relative;min-width:40px;min-height:38px;padding:3px 9px;border-radius:12px;font-size:1.1rem}
+.bstudio .bs-picks button.bs-marked{background:#e0f8ea;color:#07614c;border-color:#79d1b6;box-shadow:0 2px #79d1b6}
+.bstudio .bs-picks button[aria-pressed=true]{background:#ffeca2;color:#654315;border-color:#f3bb35;box-shadow:0 2px #efa934}
+.bstudio .bs-count svg,.bstudio .bs-btn svg{width:19px;height:19px;flex-shrink:0}
+.bstudio .bs-picks button svg{position:absolute;top:-5px;right:-4px;border-radius:50%;height:15px;width:15px;color:#fff;stroke-width:4;background:#008569;padding:1px;box-sizing:border-box}
+.bstudio .bs-sample{margin:17px auto 13px}
+.bstudio .bs-btn[data-act=listen]{color:#1461a8;background:#e2f3ff;border-color:#addbfc;box-shadow:0 2px #addbfc;font-size:1.15rem}
+.bstudio .bs-main{background:#00816f;color:white;border-color:#00816f;box-shadow:0 3px #006252}
+.bstudio button:disabled{opacity:.5;cursor:default}
+.bstudio button:enabled:hover{filter:brightness(.965)}
+.bstudio button:enabled:active{transform:translateY(2px);box-shadow:none}
+.bstudio button:focus-visible,.bstudio input:focus-visible{outline:3px solid #357bdc;outline-offset:3px}
+.bstudio .bs-paper{position:relative;overflow:hidden;width:100%;margin:auto;border-radius:18px;box-shadow:0 0 0 2px #cfe1ed;background:#fff;touch-action:none;user-select:none}
+.bstudio .bs-paper svg,.bstudio .bs-paper canvas{position:absolute;inset:0;display:block;width:100%;height:100%;max-width:none;touch-action:none}
+.bstudio .bs-paper canvas{cursor:crosshair;background:transparent;outline:none}
+.bstudio .bs-response{min-height:1.4em;margin:8px auto;color:#954719;font-weight:800}
+.bstudio .bs-response.bs-correct{color:#00715e}
+.bstudio .bs-type{font-size:1.25rem;font-weight:900;background:#eff7ff;padding:1rem;border-radius:1rem;max-width:490px;margin:auto}
+.bstudio .bs-type input{font:inherit;font-size:1.55rem;text-align:center;border:2px solid #b6d9f2;background:white;color:#14365a;border-radius:15px;display:block;width:100%;max-width:345px;margin:10px auto 0;padding:10px;box-sizing:border-box}
+@media(max-width:580px){
+ .bstudio .bs-btn{font-size:.95rem;padding:7px 9px;gap:4px}
+ .bstudio .bs-picks button{min-width:36px;padding:4px 7px;font-size:1rem}
+ .bstudio .bs-line{gap:7px}
+ .bstudio .bs-heading{gap:6px}
+ .bstudio .bs-btn svg{width:17px;height:17px}
+}

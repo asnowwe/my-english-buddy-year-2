@@ -1,0 +1,53 @@
+.hero.beachHero{background-image:url(art/beach.webp);background-position:center}
+.hero.beachHero h1{font-size:clamp(3.45rem,6.1vw,5rem);line-height:1.04}
+.unitSwitch>.unitChoices a{font-size:.96rem;padding-inline:6px;gap:.16rem}
+.unitSwitch>.unitChoices a:not([aria-current]) .ico{display:none}
+.unitSwitch>.unitChoices{gap:1px}
+@media(min-width:1100px){.unitSwitch>.unitChoices{flex:1}.unitSwitch>.unitChoices a{min-height:40px}}
+@media(min-width:816px) and (max-width:1110px){.unitSwitch>.unitChoices{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));flex:1;gap:2px}.unitSwitch>.unitChoices a{min-height:34px;white-space:normal;font-size:.98rem}.unitSwitch>.unitChoices a[aria-current] .unitId{display:none}}
+@media(max-width:815px){.unitSwitch>.unitChoices{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px}.unitSwitch>.unitChoices a,.unitSwitch>.unitChoices a:nth-child(n+4){font-size:.91rem;min-height:37px;line-height:1.08;padding:4px;white-space:normal;text-align:center}.hero.beachHero{background-position:54% center}.hero.beachHero h1{font-size:clamp(2.5rem,6.6vw,3.7rem);max-width:53%}}
+@media(max-width:630px){.hero.beachHero{background-position:56% center}.hero.beachHero h1{font-size:clamp(2rem,7.6vw,2.8rem);max-width:51%}.unitSwitch>.unitChoices{grid-template-columns:repeat(4,minmax(0,1fr))}.unitSwitch>.unitChoices a,.unitSwitch>.unitChoices a:nth-child(n+4){font-size:.88rem;min-height:37px}.unitSwitch>.unitChoices a:nth-child(n+9){grid-column:span 2}}
+@media(max-width:455px){.hero.beachHero{background-position:56% center}.hero.beachHero h1{font-size:clamp(1.8rem,8.7vw,2.5rem);max-width:50%;line-height:.98}.hero.beachHero .chip{font-size:.76rem}.unitSwitch>.unitChoices a,.unitSwitch>.unitChoices a:nth-child(n+4){font-size:.86rem;min-height:35px;padding:3px}.unitSwitch>.pdfbtn{min-height:31px;margin-top:4px}}
+.bc9{max-width:860px;margin:auto;text-align:center;color:var(--ink)}
+.bc9 .bcLine{gap:10px;flex-wrap:wrap;margin:13px auto;justify-content:center}
+.bc9 .feedback{min-height:1.6em;margin:13px auto 2px}
+.bc9 h3{font-size:1.45rem;font-family:var(--display)}
+.bcMsg{margin:10px auto;background:#fff0c2;padding:8px 16px;border-radius:15px;width:fit-content;color:var(--ink);font:600 1.25rem var(--display)}
+.bcAlbum{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:15px auto;max-width:755px}
+.bcAlbum button:last-child{grid-column:span 2}
+.bc9 .bcCard,.bcRead{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:9px;border-radius:18px;border:2px solid #c8dfe7;box-shadow:0 3px #dbe6ef;min-height:58px;color:var(--ink);background:#f7fcff;font:600 1.25rem/1.18 var(--display)}
+.bc9 .bcCard:enabled:hover,.bcRead:hover{border-color:var(--teal);background:#edfdf6}
+.bc9 .bcRight,.bc9 .bcRight:disabled{opacity:1;background:#d4fae9;border-color:#0c9e71;color:#006948;box-shadow:0 3px #a5e7cd}
+.bc9 .bcWrong{background:#ffe2db;border-color:#db8273}
+.bcAlbum .bcCard{padding:4px;background:white}
+.bcAlbum img{display:block;width:100%;height:126px;object-fit:contain;border-radius:13px}
+.bcAlbum b,.bcAlbum span{position:absolute;top:6px;left:5px;display:grid;place-items:center;background:var(--ink);color:#fff;border-radius:50%;width:31px;height:31px;font-size:1.06rem}
+.bcAlbum span{right:6px;left:auto;background:#ffdc69;color:#163758}
+.bcAlbum .bcRight span{color:white;background:#008265}
+.bcOptions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:500px;margin:18px auto}
+.bcStage{display:grid;grid-template-columns:27% auto;max-width:729px;gap:24px;align-items:center;margin:22px auto}
+.bcStage>img{display:block;width:100%;border-radius:22px}
+.bcPost{max-width:535px;margin:16px auto;border:2px solid #f7ce79;background:#fffcf2;border-radius:24px;overflow:hidden}
+.bcPost img{width:100%;display:block}.bcPost>div{padding:9px}
+.bcRead{display:flex;gap:12px;justify-content:flex-start;text-align:left;padding:9px 14px;min-height:44px;border:none;background:transparent;box-shadow:none;width:100%;font-size:1.15rem}
+.bcRead .ico{color:#008269}.bcRead:last-child{color:#6d4199}.bcEcho img{max-width:min(510px,100%);border-radius:16px;margin-top:12px}
+.bcEcho p{font-size:1.5rem;margin:9px}.bcEcho b{color:#00765f}
+@media(max-width:600px){.bcAlbum{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.bcAlbum img{height:92px}.bcAlbum b,.bcAlbum span{height:25px;width:25px;font-size:.9rem;top:2px}.bcStage{display:block;margin-top:12px}.bcStage>img{width:125px;margin:auto}.bcStage h3{margin:8px 0}.bc9 .bcCard{font-size:1.06rem;padding:6px}.bcRead{font-size:1rem}.bcOptions{gap:8px}.bc9 .bcLine{gap:6px}.bc9 .btn{font-size:1rem;padding:8px 11px}}
+
+.card .cover>img[src="art/p106.webp"],.rowImage img[src="art/p106.webp"]{object-position:50% 29%}
+.card .cover>img[src="art/p107.webp"],.rowImage img[src="art/p107.webp"]{object-position:50% 16%}
+.card .cover>img[src="art/p108.webp"],.rowImage img[src="art/p108.webp"]{object-position:50% 7%}
+.card .cover>img[src="art/p109.webp"],.rowImage img[src="art/p109.webp"]{object-position:50% 38%}
+.card .cover>img[src="art/p110.webp"],.rowImage img[src="art/p110.webp"]{object-position:50% 5%}
+.card .cover>img[src="art/p110.webp"]+.pageNo{top:10px;left:auto;right:12px}
+.card .cover>img[src="art/p111.webp"],.rowImage img[src="art/p111.webp"]{object-position:50% 10%}
+.card .cover>img[src="art/p112.webp"],.rowImage img[src="art/p112.webp"]{object-position:50% 15%}
+.card .cover>img[src="art/p113.webp"],.rowImage img[src="art/p113.webp"]{object-position:50% 49%}
+.card .cover>img[src="art/p114.webp"],.rowImage img[src="art/p114.webp"]{object-position:50% 16%}
+.card .cover>img[src="art/p115.webp"],.rowImage img[src="art/p115.webp"]{object-position:50% 15%}
+.card .cover>img[src="art/p116.webp"],.rowImage img[src="art/p116.webp"]{object-position:50% 0%}
+.card .cover>img[src="art/p116.webp"]+.pageNo{top:10px;left:auto;right:12px}
+.card .cover>img[src="art/p117.webp"],.rowImage img[src="art/p117.webp"]{object-position:50% 3%}
+.card .cover>img[src="art/p117.webp"]+.pageNo{top:10px;left:auto;right:12px}
+/* Keep the centre of a game target under the finger while pressing it. */
+.ygGame .ygAnswers button.ygGoal:active:not(:disabled){transform:translate(-50%,-50%)}

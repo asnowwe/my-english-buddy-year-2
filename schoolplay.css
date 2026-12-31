@@ -1,0 +1,149 @@
+/* My English Buddy · At school */
+.sp-zone{container:schoolplay / inline-size;text-align:center}
+.sp-zone .sp-tools{margin:1rem 0 .55rem}
+.sp-zone .sp-status{margin:.95rem 0 .55rem;min-height:1.5em;line-height:1.4}
+.sp-zone .sp-words{display:inline-block;margin-top:.5rem;padding:.4rem .85rem;color:#563a99;background:#f3efff;border-radius:15px;font-weight:900}
+.sp-zone .sp-next,.sp-zone .sp-practice{display:inline-flex;margin-bottom:.25rem}
+.sp-zone .sp-tile,.sp-zone .sp-step{
+  --tint:#fff;--edge:#d7e6ef;--shadow:#cfdfeb;
+  display:flex;position:relative;align-items:center;justify-content:center;min-width:0;
+  color:var(--ink);background:var(--tint);border:2px solid var(--edge);border-radius:20px;box-shadow:0 3px 0 var(--shadow);
+  transition:background .14s,border-color .14s,transform .14s,box-shadow .14s;
+}
+.sp-zone .sp-tile img,.sp-zone .sp-step img{display:block;object-fit:contain;user-select:none;mix-blend-mode:multiply}
+.sp-zone .sp-tile:disabled{opacity:1}
+.sp-zone .sp-tile.sp-tint0{--tint:#f5f1ff;--edge:#e4d9ff;--shadow:#d8cbf3}
+.sp-zone .sp-tile.sp-tint1{--tint:#fff3f3;--edge:#ffddde;--shadow:#f7cdcd}
+.sp-zone .sp-tile.sp-tint2{--tint:#fff9e8;--edge:#ffe5a1;--shadow:#f5d585}
+.sp-zone .sp-tile.sp-tint3{--tint:#ebf8ff;--edge:#cceeff;--shadow:#b3def3}
+.sp-zone .sp-no{
+  display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;
+  width:1.7rem;height:1.7rem;border-radius:50%;background:#fff;color:#21649f;
+  box-shadow:0 2px 0 #cdddec;font:600 1rem/1 var(--display);
+}
+.sp-zone .sp-no .ico{width:1rem;height:1rem;stroke-width:3}
+.sp-zone .sp-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;width:min(100%,795px);margin:1.1rem auto 0}
+.sp-zone .sp-grid .sp-no,.sp-zone .sp-strip .sp-no{position:absolute;top:.55rem;left:.55rem;z-index:1}
+.sp-zone .sp-grid button{padding:.58rem .5rem .6rem;flex-direction:column;gap:.28rem}
+.sp-zone .sp-grid img{height:clamp(82px,10.5cqi,108px);max-width:87%}
+.sp-zone .sp-object-label,.sp-zone .sp-choice-label{
+  display:inline-flex;gap:.45rem;justify-content:center;align-items:center;
+  font:600 1.23rem/1.25 var(--display);
+}
+.sp-zone .sp-object-label .ico{color:#6d4abe;width:1.12em;height:1.12em}
+.sp-zone .sp-vocab[aria-pressed=true] .sp-no,
+.sp-zone .sp-right .sp-no{background:var(--teal);color:#fff;box-shadow:0 2px 0 #006952}
+.sp-zone .sp-vocab.sp-active{border-color:#7052c6;box-shadow:0 3px 0 #7052c6}
+.sp-zone .sp-pick{margin-top:1.3rem}
+.sp-zone .sp-pick img{height:clamp(95px,19cqi,154px)}
+.sp-zone .sp-choice-label{min-width:1.85rem;min-height:1.85rem;border-radius:12px;padding:0 .35rem;background:#fff}
+.sp-zone .sp-pile,.sp-zone .sp-owners{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:min(100%,855px);gap:.8rem;margin:1rem auto 0}
+.sp-zone .sp-pile{
+  padding:.9rem;border-radius:23px;border:2px dashed #dcba78;
+  background:repeating-linear-gradient(0deg,#fff4d9,#fff4d9 8px,#ffefcb 9px,#fff4d9 11px)
+}
+.sp-zone .sp-piece{flex-direction:column;padding:.24rem .1rem .42rem;font-size:1rem;line-height:1.14;font-weight:900;border:2px solid #fff;border-radius:15px;box-shadow:0 3px 0 #f2d99f;cursor:grab}
+.sp-zone .sp-piece .sp-drawing{max-width:85%;height:clamp(52px,8cqi,68px);pointer-events:none}
+.sp-zone .sp-piece[aria-pressed=true]{background:#f4edff;border-color:#7951ce;box-shadow:0 3px 0 #6d4abe}
+.sp-zone .sp-piece:disabled{color:#136654;background:#ecfff6;border-color:#d1eee0;cursor:default;gap:.25rem}
+.sp-zone .sp-owner{
+  flex-direction:column;border:2px solid var(--paint);border-radius:18px;box-shadow:0 4px 0 var(--shade);
+  padding:.4rem 0 0;overflow:hidden;
+}
+.sp-zone .sp-owner-name{font:600 1.36rem/1.2 var(--display)}
+.sp-zone .sp-colour{display:flex;align-items:center;gap:.33rem;color:var(--shade);font-weight:900}
+.sp-zone .sp-colour::before{content:"";border-radius:50%;width:.79rem;height:.79rem;background:var(--paint);border:1px solid var(--shade)}
+.sp-zone .sp-surface{display:grid;width:100%;grid-template-columns:1fr 1fr;gap:4px;padding:.43rem;background:#ffe6b5;border-top:5px solid var(--paint);margin-top:.4rem}
+.sp-zone .sp-slot{display:grid;place-items:center;aspect-ratio:1.47;min-height:34px;min-width:0;background:#fff8e6;border-radius:10px}
+.sp-zone .sp-slot:empty{border:2px dashed #dbaf5a}
+.sp-zone .sp-slot .sp-drawing{width:100%;max-height:100%;filter:drop-shadow(0 2px 0 #75471222)}
+.sp-zone .sp-slot:not(:empty){animation:sp-pop .24s ease-out}
+.sp-zone .sp-owner.sp-over{outline:4px solid #7753cb;outline-offset:3px}
+.sp-zone .sp-owners{margin:.35rem auto 1.3rem}
+.sp-zone .sp-owner.sp-full{background:#e4fff2}
+.sp-zone .sp-classroom{display:flex;flex-flow:row wrap;justify-content:center;gap:1rem;width:min(100%,830px);margin:1.35rem auto 0}
+.sp-zone .sp-desk{width:calc((100% - 2rem)/3);flex-direction:column;overflow:hidden;border-color:#f3cf85;box-shadow:0 4px 0 #e6b767;background:#fff8df}
+.sp-zone .sp-desk-top{
+  position:relative;display:block;width:100%;aspect-ratio:1.99;
+  background:repeating-linear-gradient(0deg,#fff6dd,#fff6dd 12px,#fff1ce 14px,#fff6dd 16px);
+  border-bottom:5px solid #f0c276;
+}
+.sp-zone .sp-desk-top img{position:absolute;object-fit:contain;width:29%;height:49%}
+.sp-zone .sp-desk-top img:nth-child(1){left:4%;top:2%;transform:rotate(-8deg)}
+.sp-zone .sp-desk-top img:nth-child(2){left:36%;top:3%;transform:rotate(18deg)}
+.sp-zone .sp-desk-top img:nth-child(3){left:68%;top:24%;transform:rotate(-8deg)}
+.sp-zone .sp-desk-top img:nth-child(4){left:10%;top:50%;transform:rotate(-11deg)}
+.sp-zone .sp-desk-top img:nth-child(5){left:40%;top:50%;transform:rotate(20deg)}
+.sp-zone .sp-desk-label{display:flex;justify-content:center;gap:.38rem;align-items:center;padding:.4rem 0;font:600 1.18rem/1.2 var(--display)}
+.sp-zone .sp-grid.sp-actions{max-width:725px;margin-top:1.3rem}
+.sp-zone .sp-actions img{height:clamp(120px,15cqi,150px)}
+.sp-zone .sp-action .sp-no,.sp-zone .sp-step .sp-no,.sp-zone .sp-sentence .sp-no{background:#e6f5ff;box-shadow:0 2px 0 #bdddf2;color:#18639f}
+.sp-zone .sp-strip{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:.6rem;margin:1.25rem auto}
+.sp-zone .sp-step{padding:.7rem .2rem .35rem;border-radius:15px}
+.sp-zone .sp-step.sp-current{background:#fff7df;border-color:#e7aa2d;box-shadow:0 3px 0 #d59410}
+.sp-zone .sp-step.sp-current .sp-no{background:#ffc442;color:#563a00;box-shadow:0 2px 0 #d59410}
+.sp-zone .sp-step img{width:100%;height:clamp(90px,14cqi,130px)}
+.sp-zone .sp-strip .sp-no{top:.22rem;left:.25rem}
+.sp-zone .sp-sentences{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem;max-width:890px;margin:0 auto}
+.sp-zone .sp-sentence{gap:.75rem;justify-content:flex-start;padding:.78rem 1rem;text-align:left;font-size:1.16rem;font-weight:900;border-radius:16px}
+.sp-zone .sp-tile.sp-right:not(.sp-owner),.sp-zone .sp-step.sp-right{background:#e3fff4;border-color:#42b999;box-shadow:0 3px 0 #219673;color:#006953}
+.sp-zone .sp-action.sp-right .sp-no,.sp-zone .sp-step.sp-right .sp-no,.sp-zone .sp-sentence.sp-right .sp-no{background:#00886f;box-shadow:0 2px 0 #006757;color:#fff}
+.sp-zone .sp-tile.sp-wrong{background:#fff3eb;border-color:#eb8846;box-shadow:0 3px 0 #d46c2f;animation:sp-shift .25s}
+@media (hover:hover){
+  .sp-zone .sp-tile:hover:not(:disabled){transform:translateY(-2px);border-color:#6e52c0}
+}
+.sp-zone .sp-tile:active:not(:disabled){transform:translateY(2px)}
+@keyframes sp-pop{0%{transform:scale(.5)}72%{transform:scale(1.1)}100%{transform:scale(1)}}
+@keyframes sp-shift{25%{transform:translateX(-3px)}75%{transform:translateX(3px)}}
+@media (prefers-reduced-motion:reduce){.sp-zone *{animation:none!important;transition:none!important}}
+@container schoolplay (max-width:640px){
+  .sp-zone .sp-grid,.sp-zone .sp-classroom{gap:.72rem}
+  .sp-zone .sp-grid button{padding:.45rem .1rem;border-radius:15px}
+  .sp-zone .sp-object-label,.sp-zone .sp-choice-label{font-size:1rem;gap:.22rem}
+  .sp-zone .sp-no{width:1.4rem;height:1.4rem;font-size:.86rem}
+  .sp-zone .sp-grid .sp-no{top:.23rem;left:.2rem}
+  .sp-zone .sp-pile,.sp-zone .sp-owners{gap:.58rem}
+  .sp-zone .sp-pile{padding:.58rem;border-radius:15px}
+  .sp-zone .sp-piece{font-size:.9rem;border-radius:12px}
+  .sp-zone .sp-owner-name{font-size:1.12rem}
+  .sp-zone .sp-colour{font-size:.9rem}
+  .sp-zone .sp-surface{gap:2px;padding:.2rem}
+  .sp-zone .sp-classroom .sp-desk{width:calc((100% - .72rem)/2);border-radius:15px}
+  .sp-zone .sp-desk-label{font-size:1rem;padding:.25rem 0}
+  .sp-zone .sp-sentence{font-size:1rem;padding:.55rem .65rem;gap:.5rem}
+  .sp-zone .sp-strip{grid-template-columns:repeat(3,minmax(0,1fr));margin:1rem auto}
+  .sp-zone .sp-strip .sp-step{padding:.3rem 0}
+  .sp-zone .sp-sentences{gap:.65rem}
+}
+@container schoolplay (max-width:485px){
+  .sp-zone .sp-vocab{justify-content:flex-start}
+  .sp-zone .sp-grid.sp-cards,.sp-zone .sp-grid.sp-actions{gap:.55rem}
+  .sp-zone .sp-grid .sp-object-label{font-size:.96rem;line-height:1.16}
+  .sp-zone .sp-object-label .ico{display:none}
+  .sp-zone .sp-grid .sp-vocab img{height:clamp(60px,20cqi,75px);max-width:82%;margin-top:.57rem}
+  .sp-zone .sp-pick{gap:.4rem}
+  .sp-zone .sp-pick img{height:clamp(65px,24cqi,100px);max-width:95%}
+  .sp-zone .sp-grid .sp-action img{height:28cqi;max-width:92%;margin-top:.52rem}
+  .sp-zone .sp-status{font-size:.96rem;margin:.9rem 0 .62rem}
+  .sp-zone .sp-pile{gap:.52rem .32rem;padding:.38rem;border-width:1px}
+  .sp-zone .sp-piece{font-size:.82rem;line-height:1.1;padding:.1rem .06rem .31rem;border-radius:10px}
+  .sp-zone .sp-piece .sp-drawing{height:clamp(40px,12cqi,52px);max-width:100%}
+  .sp-zone .sp-owners{grid-template-columns:1fr 1fr}
+  .sp-zone .sp-owner{border-radius:13px;padding-top:.26rem}
+  .sp-zone .sp-owner-name{font-size:1.07rem}
+  .sp-zone .sp-surface{padding:.25rem;gap:.38rem;margin-top:.2rem;border-width:3px}
+  .sp-zone .sp-slot{max-height:44px;aspect-ratio:auto;min-height:36px;height:12cqi}
+  .sp-zone .sp-slot .sp-drawing{max-height:38px}
+  .sp-zone .sp-sentences{grid-template-columns:1fr;gap:.55rem}
+  .sp-zone .sp-strip .sp-step{border-radius:12px}
+  .sp-zone .sp-step img{height:23cqi}
+  .sp-zone .sp-sentence{padding:.57rem .58rem;border-radius:13px;line-height:1.22}
+  .sp-zone .sp-classroom .sp-desk-top{aspect-ratio:1.62}
+  .sp-zone .sp-tools{gap:.55rem}
+  .sp-zone .sp-tools .btn{font-size:.97rem;padding:.5rem .65rem}
+}
+@container schoolplay (max-width:300px){
+  .sp-zone .sp-grid .sp-object-label,.sp-zone .sp-grid .sp-choice-label{font-size:.83rem}
+  .sp-zone .sp-piece{font-size:.73rem}
+  .sp-zone .sp-tools .btn{font-size:.9rem;padding:.45rem .42rem}
+}

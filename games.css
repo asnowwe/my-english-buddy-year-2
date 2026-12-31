@@ -1,0 +1,166 @@
+/* Scoped to the active game, including buttons inside a lesson. */
+.ygGame{
+  --ink:#193956;
+  --deep:#085968;
+  width:100%; max-width:1040px; margin-inline:auto; color:var(--ink);
+  font:inherit; text-align:center; container:ygGame / inline-size; isolation:isolate;
+}
+.ygGame,.ygGame *{box-sizing:border-box}
+.ygGame svg{display:block;max-width:none;pointer-events:none}
+.ygGame button{
+  appearance:none;outline-offset:4px;margin:0;letter-spacing:normal;text-transform:none;
+  cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;
+  font:inherit;text-align:center;line-height:1.18;min-width:0;min-height:0;
+}
+.ygGame button:focus-visible{outline:4px solid #143d65}
+.ygHeader{
+  display:grid;grid-template-columns:max-content minmax(0,1fr) max-content; align-items:center;
+  gap:10px 16px;padding:0 2px 16px;
+}
+.ygGame .ygListen{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  height:46px;padding:0 17px; margin:0 0 4px;color:white;font-size:1.05rem;font-weight:800;
+  border-radius:16px;border:0;background:#087d83;box-shadow:0 4px 0 var(--deep);
+  transition:background .16s,transform .16s,box-shadow .16s;
+}
+.ygGame .ygListen:hover{background:#076971}
+.ygGame .ygListen:active{transform:translateY(3px);box-shadow:0 1px 0 var(--deep)}
+.ygGame .ygListen svg{height:23px;width:23px;flex-shrink:0}
+.ygQuestion{font-size:clamp(1.16rem,3.1cqw,1.65rem);font-weight:900;line-height:1.24;text-wrap:balance;overflow-wrap:anywhere}
+.ygScore{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-width:min(14cqw,105px);font-size:1rem;font-weight:900;line-height:1.1}
+.ygStars{display:flex;align-items:center;justify-content:center;gap:2px}
+.ygStars span{color:#d4dfeb}
+.ygStars .ygStar{height:20px;width:20px}
+.ygStars .ygGold{color:#ffbc14;filter:drop-shadow(0 1px 0 #e28c05)}
+.ygStage{
+  width:100%;height:clamp(296px,min(55cqw,49vh),480px);position:relative;
+  overflow:hidden;isolation:isolate;border-radius:24px;container:ygField / size;
+  background:#c6f2ff;touch-action:pan-y;user-select:none;-webkit-user-select:none;
+}
+.ygStage .ygLandscape,.ygStage .ygAnswers,.ygStage .ygRoute{
+  position:absolute;inset:0;width:100%;height:100%;
+}
+.ygStage .ygLandscape{z-index:-1}
+.ygGame .ygGoal{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;
+  position:absolute;left:var(--x);top:var(--y);width:30%;padding:0;border:0;
+  background:transparent;color:var(--ink);box-shadow:none;border-radius:16px;
+  transform:translate(-50%,-50%);font-weight:900;line-height:1.15;
+  font-size:clamp(1.03rem,2.65cqw,1.45rem);z-index:1;transition:none;
+}
+.ygGame .ygGoal:hover,.ygGame .ygGoal:active{background:transparent;box-shadow:none}
+.ygGame .ygGoal:focus-visible{outline:none}
+.ygGame .ygArt{
+  display:block;width:95%;height:clamp(65px,min(22cqw,31cqh),154px);
+  pointer-events:none;transform-origin:center;
+  filter:drop-shadow(0 5px 0 #183f611e);will-change:transform;
+}
+.ygGame .ygArt>svg,.ygGame .ygActor>svg{height:100%;width:100%;overflow:visible}
+.ygGame .ygLabel{
+  display:flex;align-items:center;justify-content:center;max-width:100%;min-width:min(95%,106px);
+  padding:.36em .68em;min-height:42px;text-wrap:balance;overflow-wrap:anywhere;
+  color:var(--ink);background:#fff;border:3px solid #fff;border-radius:17px;
+  box-shadow:0 4px 0 #183f6138,0 5px 15px #173b5b15;
+  transition:background-color .14s,border-color .14s,box-shadow .14s;
+}
+.ygGame .ygGoal:focus-visible .ygLabel{outline:4px solid #164268;outline-offset:3px}
+@media (hover:hover){
+  .ygGame:not(.ygLocked):not(.ygDragging) .ygGoal:hover .ygLabel{background:#fff7c0;border-color:#ffbc25}
+  .ygGame .ygGoal:hover{animation-play-state:paused!important}
+}
+.ygGame .ygGoal.ygAimed .ygLabel{background:#fff4a6;border-color:#ffd226;box-shadow:0 0 0 4px #fff,0 5px 12px #183f6138}
+.ygGame .ygGoal.ygAimed .ygArt{filter:drop-shadow(0 0 6px #fff) drop-shadow(0 0 5px #ffdf23)}
+.ygGame .ygGoal.ygHit .ygLabel{background:#087753;border-color:#d9ffb9;color:white}
+.ygGame .ygGoal.ygWrong .ygLabel{background:#ffe0da;border-color:#bf4f46;color:#9e2c26;animation:ygShake .38s ease-out}
+.ygGame .ygActor,.ygGame .ygHome{
+  position:absolute;left:50%;top:84%;width:min(24cqw,26cqh);height:24cqh;
+  margin-top:-12cqh;margin-left:max(-12cqw,-13cqh);
+}
+.ygGame .ygHome{
+  top:89%;height:12cqh;margin-top:-6cqh;border:3px dashed #fffef5;
+  border-radius:50%;background:#ffffff65;pointer-events:none;
+}
+.ygGame .ygActor{
+  z-index:4;cursor:grab;touch-action:none;filter:drop-shadow(0 4px 1px #31482940);
+  will-change:transform;
+}
+.ygGame.ygDragging .ygActor{cursor:grabbing}
+.ygGame .ygActor>svg{animation:ygFloat 2s ease-in-out infinite}
+.ygGame.ygDragging .ygActor>svg,.ygGame.ygLocked .ygActor>svg{animation:none}
+.ygGame.ygLocked .ygActor,.ygGame.ygLocked .ygGoal{pointer-events:none}
+.ygGame.ygLocked .ygGoal,.ygGame.ygDragging .ygGoal,.ygGame .ygGoal:focus-visible{animation-play-state:paused!important}
+.ygGame.yg-fish .ygGoal{animation:ygSwim 5.4s ease-in-out var(--delay) infinite}
+.ygGame.yg-fish .ygArt{height:clamp(72px,min(23cqw,33cqh),158px)}
+.ygGame .ygTail{animation:ygWag 1s ease-in-out infinite;transform-origin:42px 66px}
+.ygGame .ygBubble{animation:ygRise 3.8s ease-out infinite}
+.ygGame.yg-fish .ygGoal.ygHit{z-index:3}
+.ygGame.yg-durian .ygGoal{animation:ygFall 7.6s ease-in-out var(--delay) infinite}
+.ygGame.yg-durian .ygArt{height:clamp(66px,min(22cqw,27cqh),124px)}
+.ygGame.yg-durian .ygActor,.ygGame.yg-durian .ygHome{width:min(30cqw,38cqh);margin-left:max(-15cqw,-19cqh)}
+.ygGame.yg-durian .ygActor{top:86%}
+.ygGame.yg-durian .ygHome{display:none}
+.ygGame.yg-durian .ygGoal.ygHit .ygArt{z-index:2;position:relative}
+.ygGame.yg-cap .ygGoal.ygHit .ygArt{animation:ygPulse .4s ease-out}
+.ygGame .ygHit .ygSole{transform-origin:85px 115px;animation:ygTopple .46s cubic-bezier(.2,.9,.45,1.15) both}
+.ygGame .ygHit .ygSole:nth-of-type(2){--dir:-1}
+.ygGame .ygHit .ygSole:nth-of-type(3){--dir:1}
+.ygStage .ygRoute{z-index:3;opacity:0;pointer-events:none;overflow:visible}
+.ygRoute .ygPath,.ygRoute .ygPathShadow{stroke-linecap:round;stroke-dasharray:1 14;fill:none}
+.ygRoute .ygPath{stroke:#fff;stroke-width:6}
+.ygRoute .ygPathShadow{stroke:#27527180;stroke-width:10}
+.ygGame:not(.yg-fish) .ygHook{display:none}
+.ygGame.yg-fish .ygRoute path.ygPath{stroke-width:1.4;stroke-dasharray:none}
+.ygGame.yg-fish .ygRoute path.ygPathShadow{stroke-width:3.4;stroke-dasharray:none}
+.ygBurst{position:absolute;z-index:6;pointer-events:none}
+.ygBurst span{position:absolute;animation:ygSpark .78s ease-out forwards;filter:drop-shadow(0 2px 1px #61493530)}
+.ygBurst .ygStar{height:clamp(10px,2.8cqw,25px);width:clamp(10px,2.8cqw,25px)}
+.ygHint{
+  display:flex;align-items:center;justify-content:center;gap:8px;color:#315267;font-weight:800;
+  font-size:clamp(1rem,2.2cqw,1.12rem);padding:12px 3px 0;min-height:42px;
+  line-height:1.28;text-wrap:balance;
+}
+.ygHint svg{width:22px;height:22px;flex:none}
+.ygWon .ygHint{color:#087856}
+.ygMiss .ygHint{color:#a64227}
+.ygGame.ygLong .ygGoal{font-size:clamp(1rem,2.25cqw,1.24rem)}
+.ygGame.ygLong .ygLabel{padding-inline:.34em}
+@keyframes ygSwim{
+  0%,100%{transform:translate(-55%,-47%)}
+  30%{transform:translate(-50%,-54%)}
+  60%{transform:translate(-45%,-46%)}
+  85%{transform:translate(-51%,-53%)}
+}
+@keyframes ygWag{0%,100%{transform:scaleX(1) rotate(-5deg)}50%{transform:scaleX(.84) rotate(6deg)}}
+@keyframes ygRise{from{transform:translateY(36px);opacity:0}24%,67%{opacity:.95}to{transform:translateY(-48px);opacity:0}}
+@keyframes ygFall{
+  0%,100%{transform:translate(-50%,-50%) translateY(-6cqh)}
+  78%{transform:translate(-50%,-50%) translateY(9cqh)}
+}
+@keyframes ygShake{0%,100%{transform:translateX(0)}25%,75%{transform:translateX(-5px)}50%{transform:translateX(5px)}}
+@keyframes ygPulse{50%{transform:scale(1.19)}}
+@keyframes ygFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes ygSpark{from{transform:translate(-50%,-50%) scale(.2);opacity:.95}65%{opacity:.96}to{transform:translate(var(--tx),var(--ty)) scale(.85) rotate(150deg);opacity:0}}
+@keyframes ygTopple{100%{transform:translate(calc(var(--dir,0) * 7px),-15px) rotate(calc(var(--dir,.18) * 67deg)) scale(.82)}}
+@container ygGame (max-width:625px){
+  .ygHeader{grid-template-columns:1fr 1fr;gap:10px;padding-bottom:12px}
+  .ygQuestion{grid-column:1/-1;grid-row:2}
+  .ygGame .ygListen{justify-self:start;height:42px;padding-inline:13px}
+  .ygScore{justify-self:end;align-items:flex-end}
+  .ygStage{border-radius:18px}
+  .ygGame .ygLabel{padding:.36em .32em;min-height:40px;border-width:2px;border-radius:13px}
+  .ygGame .ygGoal{gap:2px}
+  .ygGame .ygArt{height:clamp(61px,21cqw,104px)}
+  .ygGame.ygLong .ygStage{height:340px}
+  .ygGame.ygLong .ygArt{height:min(18cqw,80px)}
+  .ygHint{padding-top:9px}
+}
+@container ygGame (max-width:375px){
+  .ygGame .ygGoal{font-size:1rem}
+  .ygGame .ygLabel{padding-inline:2px}
+  .ygGame .ygListen{padding-inline:10px}
+  .ygStars .ygStar{width:17px;height:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  .ygGame *{animation:none!important;transition:none!important}
+  .ygGame .ygBurst{display:none}
+}

@@ -1,0 +1,61 @@
+.crStage{margin:0 auto;max-width:930px;color:var(--ink);text-align:center}
+.crStage [hidden]{display:none!important}
+.crStage .crRow,.crList,.crPanel,.crSpeech,.crAnswers,.crDesk{margin:14px auto}
+.crStage .crRow{gap:10px;flex-wrap:wrap}
+.crList,.crPanel,.crWords,.crAnswers,.crDesk{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px}
+.crChoice,.crAnswers span{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:7px;padding:12px 20px;background:#fff;border:2px solid #c6dfe9;box-shadow:0 3px #c6dfe9;border-radius:17px;font-size:1.28rem;line-height:1.25;font-weight:800;color:var(--ink);min-width:86px}
+.crChoice:hover:enabled,.crInk:hover{border-color:#7f74d4;background:#f4efff}
+.crAnswers{gap:7px}.crAnswers span{padding:7px 11px;font-size:1rem;border:0;box-shadow:none;background:#edf6fd;gap:3px}
+.crAnswers b{color:#067363}
+.crChoice.crTry:disabled{background:#ffedeb;border-color:#e88576;box-shadow:none}
+.crChoice.crGood:disabled,.crChoice[aria-pressed="true"]{opacity:1;background:#e4fbee;border-color:#09ae80;box-shadow:0 3px #09ae80;color:#086353}
+.crChoice img,.crPanel img,.crDesk img{display:block;object-fit:contain;border-radius:10px;width:100%;margin:0 auto}
+.crPanel,.crSpeech,.crStory{background:#eff9ff;border-radius:19px;color:#163957;padding:16px;font-weight:800;font-size:1.33rem;line-height:1.45}
+.crPanel,.crSpeech{max-width:771px}
+.crSpeech{background:#fff5d7}
+.crPanel img{flex:0 1 43%;width:43%;max-height:181px}
+.crPanel>div{flex:1;min-width:min(220px,100%)}
+.crPanel p,.crStory p{margin:0 0 12px}
+.crStage .crPanel .crRow{margin-bottom:0}
+.crTwo .crChoice{width:43%;max-width:380px;padding:11px}
+.crFour .crChoice{width:23%;padding:8px 5px;font-size:1.08rem}
+.crFour img{height:105px}
+.crPets img{height:158px}
+.crWords{gap:5px}.crWords span{padding:3px 6px;border-bottom:2px solid #8cadae}
+.crStage input,.crStage select{box-sizing:border-box;border:2px solid #a7cddd;color:#134d73;background:#fff;border-radius:9px;font:inherit;padding:6px 8px;max-width:100%;font-size:1.14rem;line-height:1.25}
+.crStage input{width:142px}.crStage input::placeholder{font-size:.95rem;font-weight:700}
+.crStage .crInitial{font-size:1.08rem;font-weight:800}.crStage .crInitial input{margin-left:8px;width:108px}
+.crStage canvas{display:block;box-sizing:border-box;max-width:100%;width:100%;height:auto;touch-action:none;border:2px solid #9fc9df;background:white;border-radius:14px;cursor:crosshair}
+.crDesk{flex-wrap:nowrap;align-items:flex-start;gap:17px}
+.crDesk>div:first-child{flex:1 1 59%;min-width:0}
+.crDesk .crStory{flex:1 1 41%;min-width:0;text-align:left;margin:0;font-size:1.16rem;background:#fff8da}
+.crStory select{max-width:97%}
+.crStage .crInk{box-sizing:border-box;border:2px solid white;outline:1px solid #a5c3d3;border-radius:50%;padding:0;min-width:32px;width:34px;height:34px;display:inline-grid;place-items:center;color:#17344e}
+.crStage .crInk[aria-pressed=true]{outline:3px solid #17344e}
+.crStage .crDesk .btn{font-size:1rem;min-height:41px;padding:5px 10px;gap:5px}
+.crWrite canvas{touch-action:auto;cursor:default}
+.crWrite img{height:239px}
+.crStage .feedback{overflow-wrap:anywhere}
+@media(max-width:780px){
+ .crDesk{flex-direction:column;align-items:stretch;max-width:550px;gap:4px}
+ .crFour .crChoice{width:44%;padding:8px 5px}
+ .crPanel img{max-height:141px}
+ .crDesk .crStory,.crWrite>div:first-child{width:100%;box-sizing:border-box}
+ .crList{gap:9px}
+ .crStage .crRow{gap:8px}
+}
+@media(max-width:530px){
+ .crPanel{flex-direction:column;gap:9px;padding:13px;font-size:1.11rem}
+ .crPanel img{max-height:126px;width:90%}
+ .crTwo .crChoice{width:100%;padding:8px}
+ .crTwo .crChoice img{height:105px}
+ .crStage .crRow .btn,.crChoice{min-width:0;font-size:1.02rem;padding:7px 10px}
+ .crFour .crChoice{width:47%;font-size:.99rem}
+ .crFour img{height:77px}.crPets img{height:111px}
+ .crSpeech{font-size:1.11rem;padding:12px}
+ .crDesk .crStory{font-size:1.05rem;padding:12px}
+ .crStage input,.crStage select{font-size:1rem;padding:6px 5px}
+ .crStage .crDesk .btn{font-size:.94rem;padding:5px 6px}
+}
+.crWrite .crStory .crWritePhrase{width:98%;display:block;margin:6px 0 4px;font-size:1.02rem}
+.crWrite .crStory [data-fill]{font-size:.95rem;background:#f2faff;max-width:95%;padding:4px}

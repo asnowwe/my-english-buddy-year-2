@@ -1,0 +1,73 @@
+/* Unit 7 • science cards, material swatches and mime. */
+.tx7{max-width:810px;margin:auto;container:tx7 / inline-size}
+.tx7 .btn{font-size:1rem;padding:.58rem .95rem;min-height:44px;border-radius:14px}
+.tx7 h3,.tx7 h4{font-family:var(--display);line-height:1.3;margin:.45rem 0}
+.tx7 h3{font-size:1.45rem}
+.tx7 .subtle{margin-bottom:.87rem}
+.tx7-row{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:.68rem auto}
+.tx7-cue{max-width:500px;background:#fff3d7;color:#704400;padding:.56rem .86rem;margin:.6rem auto;border-radius:13px;font:600 1.25rem/1.32 var(--display)}
+.tx7-focus{display:flex;align-items:center;justify-content:center;gap:16px;background:#eef8ff;max-width:530px;border-radius:19px;margin:1rem auto;padding:.75rem;font:600 1.43rem/1.3 var(--display)}
+.tx7-focus img{width:36%;max-height:142px;object-fit:contain;mix-blend-mode:multiply}
+.tx7-focus span{min-width:0}
+.tx7-focus input{width:7em;max-width:95%;font:inherit;color:#145884;border:2px solid #7daac2;text-align:center;background:white;padding:.32rem;margin:.22rem;border-radius:11px}
+.tx7-deck,.tx7-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:648px;gap:12px;margin:.9rem auto}
+.tx7-card{display:flex;flex-direction:column;gap:5px;align-items:center;justify-content:center;background:white;border-radius:15px;box-shadow:0 3px 0 #dbe7f0;border:2px solid #cae0ee;color:#234668;padding:.56rem;min-width:0;min-height:54px;font:600 1.2rem/1.32 var(--display);overflow-wrap:anywhere}
+.tx7-card img{display:block;width:100%;max-height:165px;object-fit:contain;border-radius:9px}
+.tx7-card:not(:disabled):hover{background:#f7f0ff;border-color:#9966cd}
+.tx7-card[aria-pressed=true]{background:#fff2ca!important;box-shadow:0 3px 0 #dfb544;border-color:#f5af23}
+.tx7-card.tx7-try{background:#fff0e5;border-color:#de895f;color:#ab4316}
+.tx7-card:disabled{opacity:.55}
+.tx7-card.tx7-ok{opacity:1;background:#e1faf1;border-color:#189875;color:#006852;box-shadow:0 3px 0 #aeead9}
+.tx7-cols{max-width:725px}
+.tx7-cols>div{border-radius:16px;padding:.55rem;background:#eaf8ff;color:#195c90;display:flex;flex-direction:column;align-items:center;gap:5px}
+.tx7-cols>div:nth-child(2){background:#e5f8ef;color:#136551}
+.tx7-cols>div:nth-child(3){background:#fff3d7;color:#845013}
+.tx7-cols figure,.tx7-cols>div>span{background:white;margin:0;border-radius:12px;display:flex;align-items:center;justify-content:center;gap:6px;width:100%;font:600 1rem/1.22 var(--display);min-height:54px;padding:4px}
+.tx7-cols>div>span{background:#ffffff88;opacity:.8;border:2px dashed currentColor;font-size:1.52rem}
+.tx7-cols h4{font-size:1.36rem;margin:.1rem 0}
+.tx7-cols strong{font-size:.95rem;margin:.23rem 0}
+.tx7-cols img{width:39%;height:50px;object-fit:contain}
+.tx7-shop{max-width:720px;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.tx7-shop img{height:53px}
+.tx7-shop .tx7-card{font-size:.99rem;padding:5px}
+.tx7-final{border:2px dashed #b2d9cd;border-radius:22px;padding:10px}
+.tx7-final .tx7-cols figure{flex-direction:column}
+.tx7-final img{height:100px;width:95%}
+.tx7-credit{display:none}
+.tx7-example{max-width:425px;margin:.65rem auto;text-align:center}
+.tx7-example summary{font:600 1.08rem/1.4 var(--display);color:#18628b;cursor:pointer}
+.tx7-example img{width:100%;margin-top:.45rem;border-radius:14px}
+.tx7-fly{max-width:687px}
+.tx7-fly .tx7-card{position:relative;padding:5px}
+.tx7-fly img{max-height:none}
+.tx7-lines{grid-template-columns:1fr 1fr}
+.tx7-lines .tx7-card{flex-direction:row;text-align:left;justify-content:start;font-size:1.06rem}
+.tx7-lines b,.tx7-fly b{flex:none;background:#e8f3ff;color:#305985;width:28px;height:28px;border-radius:8px;display:grid;place-items:center}
+.tx7-fly b{position:absolute;left:3.75%;top:4.6%;width:16%;height:20%;background:white;border:1px solid #7facca;border-radius:5px;font-size:clamp(11px,3.2cqi,21px)}
+.tx7 .tx7-ok b{background:#058161;color:white;border:none}
+.tx7-actions .tx7-card{min-height:106px;padding:1rem}
+@container tx7 (max-width:540px){
+ .tx7-deck,.tx7-cols{gap:7px}
+ .tx7-card,.tx7-lines .tx7-card{font-size:1rem;padding:6px 4px}
+ .tx7-focus{font-size:1.18rem;gap:9px}
+ .tx7-fly{grid-template-columns:1fr 1fr}
+ .tx7-fly .tx7-card{padding:3px}
+ .tx7-cols>div{padding:3px}
+ .tx7-cols figure{flex-direction:column;gap:2px;font-size:.91rem}
+ .tx7-cols h4{font-size:1.14rem}
+ .tx7-cols .btn{font-size:.95rem;padding:.42rem}
+ .tx7-cols img{height:42px;width:84%}
+ .tx7-cols strong{font-size:.89rem}
+ .tx7-shop{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .tx7-actions,.tx7-lines{grid-template-columns:1fr}
+ .tx7-actions .tx7-card{min-height:51px;padding:.7rem}
+}
+@media print{
+ body:has(.tx7-final) :is(header,footer,dialog,.subRow,.taskTop,.tabs,.tx7> :not(.tx7-final)){display:none!important}
+ body:has(.tx7-final),body:has(.tx7-final) :is(.wrap,.workArea,.board,.tx7){margin:0;padding:0;width:100%;background:white!important;box-shadow:none;border:none;container-type:normal}
+ .tx7 .tx7-final{width:97%;margin:4mm auto;padding:4mm;position:relative;break-inside:avoid}
+ .tx7 .tx7-final:after{position:absolute;content:'Mr. Asnawi Romly';top:42%;left:0;width:100%;opacity:.16;color:#517091;transform:rotate(-30deg);font:700 39pt var(--display)}
+ .tx7-final .tx7-credit{display:block;color:#126c65;font-size:10pt;margin-top:10mm}
+ .tx7-final h3{font-size:23pt}.tx7-final figcaption{font-size:15pt}
+ .tx7-final img{height:125px}.tx7-cols>div{border:1px solid currentColor}
+}

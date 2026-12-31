@@ -1,0 +1,69 @@
+.ha6{container:ha6 / inline-size;max-width:860px;margin:auto}
+.ha6 .btn,.ha6 button{font-size:1.05rem;min-height:44px}
+.ha6 .btn{border-radius:14px;padding:.55rem .95rem}
+.ha6-row,.ha6-tools,.ha6-prompts,.ha6-bank,.ha6-cards,.ha6-pair,.ha6-options{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin:.95rem auto}
+.ha6 h3,.ha6-solo strong,.ha6-sentence,.ha6 figcaption{font:600 1.32rem/1.36 var(--display);color:#1f476c;margin:.9rem auto}
+.ha6-card,.ha6-prompts button,.ha6-chat button{background:white;border:2px solid #c4dce5;box-shadow:0 3px 0 #dce9f1;color:#1e4264;display:flex;align-items:center;justify-content:center;border-radius:18px;gap:.48rem;font:600 1.18rem/1.25 var(--display);padding:.72rem}
+.ha6-card{flex-direction:column;min-width:0;width:min(30%,219px)}
+.ha6-card img,.ha6-pair img,.ha6-solo img{width:100%;aspect-ratio:1.55;object-fit:cover;border-radius:11px;display:block}
+.ha6-card:hover:not(:disabled),.ha6-chat button:hover,.ha6-prompts button:hover{border-color:#8556c9}
+.ha6 .ha6-good{color:#056552;background:#dff9ee;border-color:#20ad8b;box-shadow:0 3px 0 #a3e5d6;opacity:1}
+.ha6 .ha6-miss{border-color:#e57a54;background:#fff3ea}
+.ha6-card img[src*="ha6-1"]:not([src$="-1.webp"]),.ha6-solo img{aspect-ratio:1.18;object-fit:contain;background:#eff8fb}
+.ha6-solo{width:min(180px,60%);margin:1rem auto .65rem}
+.ha6-pair img{width:min(45%,214px)}
+.ha6-bank span,.ha6-options label{background:#ecf6fc;padding:.5rem .9rem;border-radius:14px;color:#16557b;font:600 1.16rem/1.35 var(--display)}
+.ha6 input,.ha6 select{background:white;color:#225488;border:2px solid #8cbcca;text-align:center;border-radius:11px;padding:.48rem;font:600 1.11rem/1.2 var(--display)}
+.ha6 input{width:8.4rem}
+.ha6-options label{display:flex;flex-direction:column;gap:.35rem}
+.ha6 figure{margin:1.1rem auto;width:min(100%,580px)}
+.ha6-poster{border:2px solid #c0e9e0;background:#f3fcf7;border-radius:20px;padding:.4rem 1.25rem}
+.ha6-poster h3{text-transform:capitalize}
+.ha6-scenes{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);grid-template-rows:1fr 1fr;gap:8px}
+.ha6-scenes img{border-radius:12px;width:100%;object-fit:cover}
+.ha6-scenes>img{grid-row:1/3;height:100%}
+.ha6-scenes span{background:white;display:grid;align-content:center;border-radius:14px;padding:4px;color:#13685e;font:600 1.1rem/1.3 var(--display);border:2px dashed #9bc9b9}
+.ha6-scenes span img{height:clamp(58px,14cqi,93px);object-fit:contain}
+.ha6-scenes span b{margin-top:.28rem}
+.ha6-print canvas,.ha6-tour canvas,.ha6-example{border:2px solid #bbd4e4;background:white;border-radius:17px;display:block;width:100%;height:auto}
+.ha6 canvas{pointer-events:none}
+.ha6:has(.ha6-tools) canvas{pointer-events:auto;cursor:crosshair;touch-action:none}
+.ha6-by{display:none}
+.ha6-prompts{gap:8px}
+.ha6-prompts button{font-size:1.03rem;padding:.52rem .77rem;border-radius:13px}
+.ha6 .ico{flex:none}
+.ha6-tools{gap:7px}
+.ha6-tools button[data-ink]{width:42px;border:3px solid white;border-radius:50%;background:var(--ink6);padding:0;box-shadow:0 0 0 1px #cbdfeb;min-height:42px}
+.ha6-tools button[aria-pressed=true]{outline:3px solid #076958}
+.ha6-chat{display:flex;gap:9px;flex-direction:column;align-items:start;width:min(540px,100%);margin:auto}
+.ha6-chat button{background:#efe9ff;text-align:left}
+.ha6-chat button:nth-child(2){align-self:end;background:#ecfaff}
+.ha6-chat .ha6-good{background:#dafff0}
+.ha6 .ha6-tour{width:min(400px,100%)}
+@container ha6 (max-width:610px){
+ .ha6-card,.ha6-chat button{padding:.52rem .34rem;font-size:1.02rem;border-radius:13px}
+ .ha6-card{width:31%}
+ .ha6-cards,.ha6-bank,.ha6-options,.ha6-row{gap:8px}
+ .ha6 .btn,.ha6-prompts button{font-size:.98rem;padding:.46rem .66rem}
+ .ha6 h3,.ha6 figcaption,.ha6-sentence{font-size:1.15rem}
+ .ha6-poster{padding:.2rem .5rem}
+ .ha6-scenes span{font-size:.94rem}
+ .ha6-bank span,.ha6-options label{font-size:1rem;padding:.4rem .68rem}
+ .ha6-options label{width:46%}
+ .ha6-options select{font-size:1.01rem;padding:.4rem;width:100%}
+}
+@container ha6 (max-width:405px){
+ .ha6-card{width:47%}
+ .ha6-prompts{display:grid}
+ .ha6-prompts button{justify-content:start;text-align:left}
+ .ha6-scenes{grid-template-columns:1fr 1fr;grid-template-rows:auto auto}
+ .ha6-scenes>img{grid-column:1/3;grid-row:1;height:96px}
+}
+@media print{
+ body:has(.ha6-print) :is(header,footer,dialog,.subRow,.taskTop,.tabs,.ha6> :not(.ha6-print)){display:none!important}
+ body:has(.ha6-print),body:has(.ha6-print) :is(.wrap,.workArea,.board,.ha6){margin:0;padding:0;width:100%;background:white!important;box-shadow:none;border:none;container-type:normal}
+ .ha6 .ha6-print{width:97%;margin:4mm auto;padding:7mm;position:relative;break-inside:avoid}
+ .ha6-by{display:block;color:#126c65;font-size:10pt;margin-top:10mm}
+ .ha6 .ha6-print:after{position:absolute;content:'Mr. Asnawi Romly';top:42%;left:0;width:100%;opacity:.16;color:#517091;transform:rotate(-30deg);font:700 39pt var(--display)}
+ .ha6-print h3{font-size:23pt}.ha6-print figcaption{font-size:17pt}
+}

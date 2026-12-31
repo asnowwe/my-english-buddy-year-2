@@ -1,0 +1,104 @@
+.yhRoot{
+  width:100%;max-width:960px;margin-inline:auto;container:yh / inline-size;
+  color:#14365a;font:800 1rem/1.3 'Nunito',sans-serif;text-align:center;
+}
+.yhRoot,.yhRoot *{box-sizing:border-box}
+.yhRoot svg{display:block;flex:none;max-width:none;pointer-events:none}
+.yhRoot button{
+  appearance:none;min-width:0;min-height:44px;display:inline-flex;align-items:center;justify-content:center;
+  gap:6px;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;
+  font:inherit;line-height:1.2;color:#14365a;text-align:center;letter-spacing:normal;text-transform:none;
+  background:#fff;border:2px solid #d4e5f1;border-radius:16px;padding:8px 13px;margin:0;
+  position:relative;box-shadow:0 3px #d4e5f1;transition:box-shadow .14s,border-color .14s,background .14s;
+}
+.yhRoot button:focus-visible{outline:3px solid #254d88;outline-offset:3px;z-index:2}
+.yhRoot button:active{transform:translateY(2px);box-shadow:none}
+.yhRoot .yhAsk,.yhRoot .yhControls,.yhRoot .yhInfo{display:flex;align-items:center;justify-content:center;gap:10px}
+.yhRoot .yhAsk{flex-wrap:wrap;gap:10px 14px}
+.yhRoot .yhStep,.yhRoot .yhLetter,.yhRoot .yhIndex,.yhRoot .yhTick{
+  display:inline-flex;align-items:center;justify-content:center;flex:none;
+  background:#e2f2ff;color:#165593;border-radius:100px;font:600 1.06rem/1 'Fredoka',sans-serif;
+}
+.yhRoot .yhStep{padding:8px 15px;background:#dbf7ed;color:#08715e;white-space:nowrap}
+.yhRoot .yhText{font:600 clamp(1.25rem,3cqw,1.64rem)/1.18 'Fredoka',sans-serif;text-wrap:balance}
+.yhRoot .yhSayText{color:#076452}
+.yhRoot .yhInfo{
+  min-height:2em;margin:8px auto 13px;color:#486580;gap:6px;text-wrap:balance;font-size:1.02rem;
+}
+.yhRoot .yhInfo svg,.yhRoot .yhControls svg{width:20px;height:20px}
+.yhRoot .yhInfo.yhOK{color:#00715e}
+.yhRoot .yhInfo.yhTip{color:#7d5304}
+.yhRoot .yhInfo.yhTry{color:#a53c1b}
+.yhRoot .yhHear{background:#e2f3ff;border-color:#a7dafc;box-shadow:0 3px #a7dafc;color:#145a99}
+.yhRoot .yhSaid{background:#00816f;border-color:#00816f;color:white;box-shadow:0 3px #006353}
+.yhRoot .yhCards,.yhRoot .yhPalette{display:grid;gap:clamp(6px,1.5cqw,15px);margin:0 auto}
+.yhRoot .yhCards{grid-template-columns:repeat(4,minmax(0,1fr));max-width:842px}
+.yhRoot .yhPick{flex-direction:column;padding:23px 6px 8px;gap:3px}
+.yhRoot .yhHat{width:100%;height:clamp(52px,16.5cqw,141px)}
+.yhRoot .yhIndex,.yhRoot .yhTick,.yhRoot .yhLetter{width:27px;height:27px}
+.yhRoot .yhIndex,.yhRoot .yhTick{position:absolute;top:6px;left:6px}
+.yhRoot .yhTick{left:auto;right:6px;color:#fff;background:#00816f}
+.yhRoot .yhTick svg{width:71%;height:71%;stroke-width:3.6}
+.yhRoot .yhPick.yhCurrent{border-color:#008c76;background:#e7fbf6;box-shadow:0 3px #008c76}
+.yhRoot .yhPick.yhCurrent .yhIndex{background:#00816f;color:white}
+.yhRoot .yhFinished{background:#f0fcf5;border-color:#93dabc;box-shadow:0 3px #93dabc;color:#066453}
+.yhRoot .yhPop .yhHat{animation:yhPop .45s ease-out}
+.yhRoot .yhPalette{grid-template-columns:repeat(6,minmax(0,1fr));margin:24px auto 6px;max-width:842px}
+.yhRoot .yhSwatch{display:flex;flex-direction:column;padding:5px 4px 10px;gap:2px}
+.yhRoot .yhDaub{width:100%;height:clamp(48px,8cqw,70px)}
+.yhRoot .yhSwatch.yhCorrect{border-color:var(--paint);box-shadow:0 3px var(--paint)}
+.yhRoot .yhBoard{
+  display:grid;grid-template-columns:clamp(69px,19cqw,157px) minmax(0,1fr) clamp(84px,24cqw,187px);
+  max-width:824px;margin:0 auto 5px;gap:0;align-items:stretch;
+}
+.yhRoot .yhLanes{position:relative;margin:0 4px;pointer-events:none;z-index:1}
+.yhRoot .yhTrails{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.yhRoot .yhDots{animation:yhFollow 1.2s linear infinite}
+.yhRoot .yhDonePath{opacity:.56}
+.yhRoot .yhLeft,.yhRoot .yhRight{display:grid;grid-template-rows:repeat(4,clamp(82px,11cqw,93px));align-items:stretch}
+.yhRoot .yhLeft .yhPick,.yhRoot .yhRight .yhName{
+  position:relative;display:flex;flex-direction:row;justify-content:center;gap:5px;
+  padding:2px 6px;margin:5px 0;border-radius:17px;font:600 clamp(1.08rem,2.5cqw,1.25rem)/1.15 'Fredoka',sans-serif;
+}
+.yhRoot .yhLeft .yhIndex{position:static}
+.yhRoot .yhLeft .yhHat{height:100%;width:min(74%,87px)}
+.yhRoot .yhFace{height:100%;width:min(37%,64px)}
+.yhRoot .yhLeft .yhTick,.yhRoot .yhRight .yhTick{width:20px;height:20px;top:-4px;right:-3px}
+.yhRoot .yhName.yhClue{box-shadow:0 0 0 3px #ffd34b;border-color:#ffd34b}
+.yhRoot .yhOops{animation:yhOops .38s ease-out}
+@media (hover:hover){
+  .yhRoot button:hover{border-color:#81c1de}
+  .yhRoot .yhSwatch:hover{border-color:var(--paint);box-shadow:0 3px var(--paint)}
+  .yhRoot .yhSaid:hover{border-color:#006353;background:#006353}
+}
+@keyframes yhFollow{to{stroke-dashoffset:-30}}
+@keyframes yhPop{0%,100%{transform:scale(1)}55%{transform:scale(1.1) rotate(-4deg)}}
+@keyframes yhOops{0%,100%{transform:translateX(0)}25%,75%{transform:translateX(-5px);border-color:#e05a40}50%{transform:translateX(5px)}}
+@container yh (max-width:705px){
+  .yhRoot .yhAsk{gap:10px}
+  .yhRoot .yhControls{flex-basis:100%}
+  .yhRoot .yhIndex,.yhRoot .yhTick,.yhRoot .yhLetter{width:22px;height:22px;font-size:.95rem}
+  .yhRoot .yhIndex,.yhRoot .yhTick{top:3px;left:3px}
+  .yhRoot .yhTick{left:auto;right:3px}
+  .yhRoot .yhRight .yhName,.yhRoot .yhLeft .yhPick{padding:3px;gap:2px}
+  .yhRoot .yhPalette{margin-top:18px}
+  .yhRoot .yhInfo{margin:7px auto 9px}
+}
+@container yh (max-width:595px){
+  .yhRoot .yhPalette{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:11px}
+  .yhRoot .yhLeft .yhIndex,.yhRoot .yhLetter{position:absolute;top:1px;left:1px;width:19px;height:19px}
+  .yhRoot .yhLeft .yhHat{height:88%;width:91%;margin-top:6px}
+  .yhRoot .yhRight .yhName{flex-direction:column;gap:0;padding:0;font-size:1rem}
+  .yhRoot .yhFace{height:46px;width:46px}
+  .yhRoot .yhSwatch{padding:2px 0 6px}
+  .yhRoot .yhPick{padding:21px 2px 4px}
+  .yhRoot .yhColour{font-size:.95rem}
+}
+@container yh (max-width:390px){
+  .yhRoot .yhText{font-size:1.12rem}
+  .yhRoot .yhStep{padding:6px 9px;font-size:1rem}
+  .yhRoot .yhInfo{font-size:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  .yhRoot *{animation:none!important;transition:none!important}
+}

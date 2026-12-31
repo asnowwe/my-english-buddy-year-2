@@ -1,0 +1,48 @@
+/* Unit 7 • shop and party */
+.ga7{max-width:840px;margin:auto;container:garment / inline-size}
+.ga7 .btn{padding:.57rem 1rem;border-radius:14px;min-height:45px;font-size:1.08rem}
+.ga7-bar{gap:12px;margin:.9rem auto .5rem}
+.ga7-grid,.ga7-slots{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin:1rem auto}
+.ga7-choice{position:relative;display:flex;align-items:center;justify-content:center;min-width:120px;font:600 1.25rem/1.25 var(--display);padding:.81rem 1.09rem;border-radius:16px;border:2px solid #cedeeb;box-shadow:0 3px 0 #d8e7f2;color:#214963;background:white}
+.ga7-choice:not(:disabled):hover{border-color:#9265cf;background:#f8f3ff}
+.ga7-choice.ga7-right{opacity:1;background:#e0faee;color:#017453;box-shadow:0 3px 0 #a1e8ca;border-color:#1f9c70}
+.ga7-choice.ga7-wrong{opacity:.72;background:#ffede7;border-color:#df7848;color:#ac4825}
+.ga7-caption{max-width:695px;padding:14px 20px;display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem auto;background:#edf8ff;border-radius:20px;font:600 1.5rem/1.36 var(--display)}
+.ga7-caption img{width:33%;height:155px;object-fit:contain;border-radius:12px}
+.ga7-caption>div{flex:1;min-width:0}
+.ga7-blank{color:#007963}
+.ga7-words .ga7-choice,.ga7-slots span{min-width:54px;padding:10px 14px;font:600 1.2rem/1.25 var(--display)}
+.ga7-slots{gap:7px;margin:.45rem auto}
+.ga7-slots span{background:#fff;border:2px dashed #96b5d1;color:#708cae;border-radius:13px}
+.ga7-slots .ga7-full{background:#d9f9ed;color:#067458;border:2px solid #5eb697}
+.ga7-shop,.ga7-party,.ga7-rail{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:1rem auto;max-width:510px}
+.ga7-shop .ga7-choice,.ga7-party .ga7-choice{flex-direction:column;gap:6px;min-width:0;padding:6px;}
+.ga7-shop img,.ga7-party img{display:block;width:100%;border-radius:11px}
+.ga7-party,.ga7-rail{grid-template-columns:repeat(4,minmax(0,1fr));max-width:795px}
+.ga7-party img{height:118px;object-fit:contain}
+.ga7-rail{max-width:590px;grid-template-columns:repeat(8,minmax(0,1fr));gap:5px}
+.ga7-rail span{display:grid;gap:2px;padding:4px;background:#eff6fd;color:#486c8a;font:600 .98rem/1.2 var(--display);border-radius:11px;border:2px solid transparent}
+.ga7-rail .ga7-now{background:#fff2d9;border-color:#e5b540;color:#935412}
+.ga7-rail img{width:100%;height:41px;object-fit:contain;mix-blend-mode:multiply}
+.ga7-script{display:inline-block;font:600 1.24rem/1.32 var(--display);padding:.52rem 1.25rem;border-radius:15px;background:#fff5dc;color:#70421b;margin:.4rem auto}
+.ga7-ask{display:flex;flex-direction:column;gap:11px;max-width:510px;margin:.65rem auto}
+.ga7-ask button{justify-content:flex-start;text-align:left}
+.ga7-ask b{margin-left:auto;color:#03775d}
+.ga7-ask b:empty{display:none}
+.ga7-write p{font-size:1.14rem}
+@container garment (max-width:575px){
+ .ga7 .btn{font-size:.99rem;padding:.52rem .73rem}
+ .ga7-caption{flex-direction:column;gap:10px;padding:12px;font-size:1.23rem}
+ .ga7-caption img{width:min(100%,215px);height:126px}
+ .ga7-caption>div{width:100%}
+ .ga7-choice{font-size:1.1rem;min-width:92px;padding:.66rem .85rem}
+ .ga7-slots,.ga7-grid,.ga7-bar{gap:8px}
+ .ga7-words .ga7-choice,.ga7-slots span{padding:9px 10px;min-width:43px;font-size:1.06rem}
+ .ga7-party{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .ga7-party img{height:92px}
+ .ga7-rail{grid-template-columns:repeat(4,minmax(0,1fr));max-width:315px}
+ .ga7-rail img{height:31px}
+ .ga7-script{font-size:1.1rem}
+ .ga7-ask button{flex-wrap:wrap;justify-content:center;text-align:center}
+ .ga7-ask b{width:100%}
+}

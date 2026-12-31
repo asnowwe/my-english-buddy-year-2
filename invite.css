@@ -1,0 +1,59 @@
+.in9{container:invites / inline-size;max-width:816px;margin:auto;text-align:center}
+.in9 .btn{padding:.61rem 1.1rem;min-height:44px;font-size:1.12rem;border-radius:15px}
+.in9row{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:12px;margin:16px auto}
+.in9 img{object-fit:contain;display:block;margin:auto;max-width:100%;border-radius:10px}
+.in9pick{font:600 1.3rem/1.2 var(--display);min-height:53px;min-width:111px;border:2px solid #c4ddea;border-radius:17px;box-shadow:0 3px #d8e7f1;background:white;color:#203f60;padding:11px 18px}
+.in9pick:enabled:hover,.in9pick:focus-visible{background:#eff9ff;border-color:#369bd6}
+.in9pick.in9no{background:#fff5ec;color:#93462a;border-color:#f1957d;opacity:.74}
+.in9pick.in9past,.in9pick.in9yes{color:#006a50;background:#def9eb;border-color:#26b48b;box-shadow:0 3px #b0e6d7;opacity:1}
+.in9pick.in9past{opacity:.76}
+.in9pic,.in9line{font:600 1.52rem/1.33 var(--display);max-width:634px;margin:12px auto;display:flex;align-items:center;justify-content:center;gap:14px;padding:14px 20px;background:#eef7ff;border-radius:19px;color:#18446a}
+.in9pic>div{flex:1}
+.in9pic img{width:38%;max-height:171px}
+.in9pic b,.in9script{color:#733ea8}
+.in9script{flex-basis:100%;font:600 1.31rem/1.25 var(--display)}
+.in9film,.in9wide,.in9two,.in9bags,.in9list,.in9column{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:691px}
+.in9film,.in9bags{grid-template-columns:repeat(3,minmax(0,1fr))}
+.in9column{grid-template-columns:minmax(0,1fr);max-width:362px}
+.in9film .in9pick,.in9wide .in9pick,.in9two .in9pick,.in9bags .in9pick{position:relative;padding:7px;min-width:0}
+.in9film img,.in9wide img,.in9two img,.in9bags img{margin:auto;width:100%;height:auto;max-height:156px}
+.in9two{max-width:511px}
+.in9two img{max-height:206px}
+.in9film b,.in9wide b,.in9two b,.in9list b{display:grid;place-items:center;background:#1f688f;color:white;font:600 1.08rem/1.1 var(--display);width:33px;height:33px;border-radius:50%;box-shadow:0 0 0 2px white}
+.in9film b,.in9wide b,.in9two b{position:absolute;top:8px;left:8px}
+.in9two b{left:50%;top:auto;bottom:-6px;transform:translateX(-50%)}
+.in9yes b,.in9past b{background:#008052}
+.in9step img{height:144px}
+.in9list .in9pick{display:flex;gap:12px;align-items:center;padding:7px 11px;font-size:1.16rem;text-align:left}
+.in9list b{flex-shrink:0}
+.in9bags small{font-size:1.04rem;display:block;padding-top:4px}
+@container invites (max-width:580px){
+ .in9row{gap:9px;margin:12px auto}
+ .in9 .btn,.in9pick{padding:9px 12px;font-size:1.06rem;min-width:auto;min-height:45px}
+ .in9pic,.in9line,.in9script{font-size:1.21rem;gap:8px;padding:10px}
+ .in9pic img{width:38%;max-height:135px}
+ .in9film b,.in9wide b,.in9two b,.in9list b{width:25px;height:25px;font-size:.94rem}
+ .in9film .in9pick,.in9wide .in9pick,.in9two .in9pick,.in9bags .in9pick{padding:4px;border-radius:12px}
+ .in9film,.in9bags{grid-template-columns:repeat(2,minmax(0,1fr));max-width:359px}
+ .in9film img,.in9bags img{max-height:118px}
+ .in9wide{grid-template-columns:minmax(0,1fr);max-width:310px}
+ .in9wide .in9pick{display:flex;align-items:center;gap:8px}
+ .in9wide b{position:static;flex-shrink:0}
+ .in9wide img{width:82%}
+ .in9list{grid-template-columns:minmax(0,1fr);max-width:380px}
+ .in9list .in9pick{font-size:1.04rem}
+ .in9step img{height:107px}
+}
+@container invites (max-width:385px){
+ .in9pic{flex-direction:column;gap:7px}
+ .in9pic img{width:70%;height:105px}
+ .in9pic,.in9line{font-size:1.1rem}
+ .in9film b{top:4px;left:4px}
+}
+.in9bookhint{color:#006555;font-size:.96rem}
+.in9review:not(:empty){margin:16px auto 5px;padding:12px 10px 5px;max-width:575px;background:#edf8ff;border-radius:19px}
+.in9review h3{font-size:1.34rem}
+.in9review .in9row{display:grid;grid-template-columns:1.13fr 1fr;gap:8px;margin:10px auto}
+.in9review .btn{font-size:1rem;padding:7px 5px;line-height:1.23;white-space:normal}
+.in9review .ico{flex-shrink:0;width:1.04rem;height:1.04rem}
+@container invites (max-width:420px){.in9review .btn{font-size:.91rem}.in9review .ico{display:none}}
